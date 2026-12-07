@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urbanrise - Restricted Access</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  color: #172033;
+}
+.card {
+  background: white;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.08);
+}
+h1 {
+  text-align: center;
+  color: #006eae;
+  margin-bottom: 8px;
+}
+.subtitle {
+  text-align: center;
+  font-size: 16px;
+}
+.description {
+  text-align: center;
+  color: #737b87;
+  font-size: 13px;
+  margin-bottom: 32px;
+}
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d6dbe2;
+  border-radius: 8px;
+  font-size: 15px;
+}
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #006eae;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+.footer {
+  text-align: center;
+  color: #737b87;
+  font-size: 12px;
+  margin-top: 24px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Urbanrise</h1>
+  <div class="subtitle">Talent Acquisition Portal</div>
+  <p class="description">Restricted access - Internal preview</p>
+  <form action="/api/login" method="POST">
+    <label for="password">Access password</label>
+    <input id="password" name="password"
+      type="password" placeholder="Enter access password"
+      autocomplete="current-password" required>
+    <button type="submit">Access portal</button>
+  </form>
+  <div class="footer">Authorized personnel only</div>
+</div>
+</body>
+</html>
